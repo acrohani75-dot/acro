@@ -190,8 +190,17 @@ var FORMS = [
 /* ---------- 1. 개인정보 수집·이용 동의서 (정본 이식: 초진설문지2026 GAS P12 — 실사용 디지털 정본) ---------- */
 { id:"privacy", title:"개인정보 수집·이용 동의서", short:"신환 필수. CCTV 고지 포함", verified:true,
   html: '<h1>개인정보 수집·이용 동의서</h1><p class="lead">ACRO KOREAN MEDICINE CLINIC</p><div class="c-block">본원은 개인정보 보호법 등 관련 법령상의 개인정보 보호 규정을 준수하며 귀하의 개인정보 보호에 최선을 다하고 있습니다. 본원은 개인정보 보호법 제15조 및 제22조에 근거하여, 다음과 같이 개인정보를 수집·이용하는 데 동의를 받고자 합니다. <p><b>· 수집하는 개인정보의 항목</b><br>필수정보: 환자 이름, 주민등록번호, 주소, 일반 전화번호, 휴대폰 번호, 진료과목 (의료법에 근거하여, 방문에 의한 진료 신청 시 동의 없이 수집할 수 있는 개인정보)<br>선택정보: 가족관계, 유입경로, 직업, 소개자, 이메일, 영상장비 촬영 자료</p> <p><b>· 개인정보의 수집·이용 목적</b><br>환자의 진단·치료·질병 예방 및 건강 증진을 위한 제반 진료 업무, 진료비 청구·수납·환불 등 원무 서비스, 진료 예약 및 조회·검사 결과 안내·한약(약품) 발송 안내, 원외 탕전실로의 처방 전송(탕전 업무), 교육·연구·통계·외부 수탁검사·협력 병의원 진료 의뢰, 병원 운영을 위한 법적/행정적 대응, 민원 처리, 가족 등에게 병의 증세·환자 상태 설명, 의학 관련 건강정보 및 병원 이용 안내, 정보통신망법 제50조에 의한 전자적 전송매체를 이용한 광고성 정보 전송, <b>개인을 알아볼 수 없는 형태의 인바디 등 데이터를 통계·연구·성과 홍보에 활용</b> 등.</p> <p><b>· 개인정보의 보유 및 이용 기간</b><br>본원에서 수집한 개인정보는 법정 보관기간 동안만 보유하며 그 이후에는 삭제합니다. 정보제공자가 삭제를 요청할 경우 즉시 삭제합니다. 단, 타 법령의 규정에 의해 보유하도록 한 기간 동안은 보관할 수 있습니다.</p> <p><b>· 동의 거부권 및 불이익</b><br>귀하는 개인정보 수집·이용 동의를 거부할 권리가 있습니다. 다만 거부 시 진료 관련 안내 서비스를 받을 수 없음을 참고하시기 바랍니다. 동의 거부에 따른 진료상 불이익은 없습니다.</p> <p><b>· CCTV 촬영 영상정보</b><br>설치장소: 대기실·데스크, 검사실, 상담실, 추나치료실, 침구치료실 일부 / 목적: 범죄 예방·수사, 시설 안전·화재 예방, 환자와의 분쟁 발생 자료 확보 등.</p> <p style="color:#888;">※ 본원은 동의한 내용 외의 다른 목적으로 활용하지 않으며, 의료법·개인정보 보호법·정보통신망법을 준수합니다. (만 14세 미만 아동은 법정대리인 동의 필요)</p></div><div class="c-block"><b class="tt">동의 확인</b><div class="agreeRow"><label><input type="radio" name="ag_privacy" value="Y" data-req="1"> 위 내용을 충분히 읽고 이해하였으며, 개인정보 수집·이용에 동의합니다</label><label><input type="radio" name="ag_privacy" value="N"> 동의하지 않습니다</label></div></div>' },
-/* ---------- 2a. 아크로컷 시술동의서 (정본 이식: 시술초진설문지 GAS SRC — 원본 설문지 verbatim) ---------- */
-{ id:"procCut", title:"아크로컷 지방분해약침 시술동의서", short:"아크로컷 시술 환자", verified:true,
+/* ---------- 2. 시술 동의서 한 장 (원장 261021 '지방분해약침의 경우 ~ 온다의 경우 ~ 슈링크의 경우 ~ 체크는 하나만' → '오케이') — 2a·2b 문장 그대로,
+   원천·대조 acrod/consent/draft/build_procall_draft_261021.py (--check). 안면 밸런스·환불 규정서는 따로 ---------- */
+{ id:"procAll", title:"시술 동의서", short:"아크로컷·ONDA·슈링크 시술 환자 (한 장 · 체크 하나)", verified:true,
+  html: '\
+<h1>시술 동의서</h1><p class="lead">아크로한의원<br>지방분해약침(아크로컷) · 온다(ONDA) · 슈링크</p><p style="margin-top:8px">받으시는 시술에 따라 아래와 같은 증상이 나타날 수 있습니다.</p><div style="margin-top:16px;font-weight:800">1. 시술별 안내와 나타날 수 있는 반응</div>\
+<div class="c-block"><b class="tt">■ 지방분해약침(아크로컷)의 경우</b><div style="margin-top:2px;font-weight:700;color:#1f6f5c">시술 안내</div>아크로컷 지방분해 약침은 상백피, 후박의 생약 추출물을 동결건조한 국소 지방분해 약침을 피하지방층에 자입시켜 지방 분해를 촉진하는 한방 비수술 요법으로, 시술 시간은 5~10분 이내입니다.<div style="margin-top:12px;font-weight:700;color:#1f6f5c">시술 후 반응</div>시술 후, 시술 부위에 일시적인 멍, 붓기, 열감, 멍울, 뻐근한 통증, 소양감 등의 불편함이 발생할 수 있으며, 짧게는 2~3일, 길게는 7~10일 이후 소실됩니다.<br><br>흔치는 않으나, 환자분의 상태에 따라 일시적인 어지러움, 무력감, 체력저하가 발생할 수 있으며 매우 드물게 알러지 반응에 의한 쇼크가 발생할 수도 있습니다.<br><br>본 원에서는 이러한 반응에 대처할 수 있는 약물 및 의학적 처치를 구비하여, 안전한 약침 시술을 위해 준비하고 있습니다.<div style="margin-top:14px;font-weight:700;color:#1f6f5c">문진</div><div style="margin-top:4px">1) 평소에 음식이나 곤충, 금속 등에 대한 알러지가 있습니까?</div><div class="agreeRow"><label><input type="radio" name="cutq1" value="N" data-req="0"> 없음</label><label><input type="radio" name="cutq1" value="Y"> 있음</label></div><div class="kv"><b>있음 (내용)</b><input class="fv" data-k="알러지내용" placeholder="있는 경우 기재"></div><div style="margin-top:10px">2) 과거에 약침/주사 치료 등으로 알레르기 반응이 일어난 적이 있습니까?</div><div class="agreeRow"><label><input type="radio" name="cutq2" value="N"> 없음</label><label><input type="radio" name="cutq2" value="Y"> 있음</label></div><div class="kv"><b>있음 (상세)</b><input class="fv" data-k="약침반응상세" placeholder="년도 / 시술 / 증상"></div><div style="margin-top:10px">3) 평소 아래의 질환/증상을 갖고 있거나 과거력이 있으신 분의 해당하는 질환/증상에 체크해주세요.</div><div class="chk"><input type="checkbox"> <span>결핵</span></div><div class="chk"><input type="checkbox"> <span>매독</span></div><div class="chk"><input type="checkbox"> <span>간염</span></div><div class="chk"><input type="checkbox"> <span>천식</span></div><div class="chk"><input type="checkbox"> <span>뇌혈관질환</span></div><div class="chk"><input type="checkbox"> <span>심질환</span></div><div class="chk"><input type="checkbox"> <span>신질환</span></div><div class="chk"><input type="checkbox"> <span>당뇨</span></div><div class="chk"><input type="checkbox"> <span>아토피 등 알레르기 질환</span></div><div class="chk"><input type="checkbox"> <span>와파린 등 항응고제 복용중</span></div></div>\
+<div class="c-block"><b class="tt">■ 온다(ONDA) · 슈링크의 경우</b><div style="margin-top:2px;font-weight:700;color:#1f6f5c">시술 안내</div>ONDA 리프팅은 2.45GHz의 극초단파를 이용하여 피부 및 피하지방층에 작용하는 비침습적 체형 개선 시술로 시술 부위의 국소 지방, 셀룰라이트, 피부 탄력 저하를 개선하는 효과가 있습니다.<br><br>슈링크 리프팅은 고강도 집속 초음파(HIFU)를 피부 속 일정 깊이에 모아 열을 전달하는 비침습적 리프팅 시술로 피부 탄력 저하, 처짐, 국소 지방을 개선하는 효과가 있습니다.<div style="margin-top:12px;font-weight:700;color:#1f6f5c">시술 중·후 반응<span style="color:#5b6474;font-weight:400"> — 온다·슈링크 같음</span></div>시술 중 피부가 붉게 변하는 홍반, 열감, 통증이 발생될 수 있으며, 의료진이 실시간으로 모니터링하며 이상 반응 발생 시 즉시 출력을 조절하거나 시술을 중단할 수 있습니다.<br><br>시술 후 일시적으로 발적, 열감, 부종, 멍, 압통, 결절감 등의 반응이 나타날 수 있으며, 이는 대개 일시적으로 나타나 자연 호전되지만, 개인에 따라 수 주간 지속될 수 있습니다.<br><br>드물게 화상, 수포, 감각 이상, 피부염 등의 이상 반응이 발생할 수 있으며, 이 경우 냉찜질, 진정치료, 필요 시 추가 약물치료 또는 타 의료기관 연계를 통해 적절한 처치를 시행합니다.</div>\
+<div class="c-block"><b class="tt">2. 환불 규정</b>이미 받은 시술은 환불이 불가하며, 패키지 결제 후 차액 환불할 경우, 패키지 변경가격 기준으로 환불합니다.<div style="margin-top:10px"><b>지방분해약침(아크로컷)</b><br>환불 예시 : 20cc 패키지를 결제하여 12cc 진행 후 나머지 8cc를 환불 할 경우, 처음부터 12cc 패키지를 진행했다 가정한 뒤 그 차액을 환불합니다.</div><div style="margin-top:10px"><b>온다(ONDA) · 슈링크</b><br>환불 예시 : 3회 패키지를 결제하여 1회 진행 후 나머지 2회를 환불 할 경우, 처음부터 1회 패키지를 진행했다 가정한 뒤 그 차액을 환불합니다.<br>선결제한 시술(패키지·시술권)의 이용 기한은 결제일로부터 1년입니다.</div><div style="margin-top:10px">단, 이벤트 패키지는 이벤트 가격을 기준으로 환불합니다.</div></div>\
+<div class="c-block"><b class="tt">3. 확인</b><div class="chk"><input type="checkbox" data-req="1"> <span>본인은 위 내용에 관하여 충분히 설명을 듣고, 정확하게 이해한 상태에서 이 시술동의서를 작성하였습니다.<br>시술 후 반응에 대한 의학적 처치를 담당 의사에게 위임하며 동의합니다.<br>기재한 정보를 아크로 한의원에 제공함을 동의합니다.</span></div></div>' },
+/* ---------- 2a. 아크로컷 시술동의서 (정본 이식: 시술초진설문지 GAS SRC — 원본 설문지 verbatim) — [261021 내림: procAll 로 대체 · retired 는 직원 목록에서만 숨김, 옛 서명본 판별용으로 남김] ---------- */
+{ id:"procCut", title:"아크로컷 지방분해약침 시술동의서", short:"아크로컷 시술 환자", verified:true, retired:true,
   html: '\
 <h1>아크로컷 지방분해약침 시술동의서</h1>\
 <p class="lead">아크로한의원</p>\
@@ -230,20 +239,21 @@ var FORMS = [
 <div class="chk"><input type="checkbox" data-req="1"> <span>기재한 정보를 아크로 한의원에 제공함을 동의합니다.</span></div>\
 <div class="agreeRow"><label><input type="radio" name="ag_procCut" value="Y" data-req="1"> 동의함</label>\
 <label><input type="radio" name="ag_procCut" value="N"> 동의하지 않음</label></div></div>' },
-/* ---------- 2b. 바디리프팅(ONDA·아크로웨이브) 시술동의서 (정본 이식: 시술초진설문지 GAS SRC — 원본 설문지 verbatim) ---------- */
-{ id:"procWave", title:"바디리프팅(ONDA·아크로웨이브) 시술동의서", short:"ONDA·웨이브 시술 환자", verified:true,
+/* ---------- 2b. 리프팅(ONDA·슈링크) 시술동의서 (정본 이식: 시술초진설문지 GAS SRC — 원본 설문지 verbatim) — [261021 내림: procAll 로 대체] ---------- */
+{ id:"procWave", title:"리프팅(ONDA·슈링크) 시술동의서", short:"ONDA·슈링크 시술 환자", verified:true, retired:true,
   html: '\
-<h1>바디리프팅(ONDA·아크로웨이브) 시술동의서</h1>\
+<h1>리프팅(ONDA·슈링크) 시술동의서</h1>\
 <p class="lead">아크로한의원</p>\
 <div class="c-block"><b class="tt">1. 시술 안내</b>\
-본시술은 2.45GHz의 극초단파를 이용하여 피부 및 피하지방층에 작용하는 비침습적 체형 개선 시술로 시술 부위의 국소 지방, 셀룰라이트, 피부 탄력 저하를 개선하는 효과가 있습니다.</div>\
+ONDA 리프팅은 2.45GHz의 극초단파를 이용하여 피부 및 피하지방층에 작용하는 비침습적 체형 개선 시술로 시술 부위의 국소 지방, 셀룰라이트, 피부 탄력 저하를 개선하는 효과가 있습니다.<br><br>슈링크 리프팅은 고강도 집속 초음파(HIFU)를 피부 속 일정 깊이에 모아 열을 전달하는 비침습적 리프팅 시술로 피부 탄력 저하, 처짐, 국소 지방을 개선하는 효과가 있습니다.</div>\
 <div class="c-block"><b class="tt">2. 시술 중·후 반응</b>\
 시술 중 피부가 붉게 변하는 홍반, 열감, 통증이 발생될 수 있으며, 의료진이 실시간으로 모니터링하며 이상 반응 발생 시 즉시 출력을 조절하거나 시술을 중단할 수 있습니다.<br><br>\
 시술 후 일시적으로 발적, 열감, 부종, 멍, 압통, 결절감 등의 반응이 나타날 수 있으며, 이는 대개 일시적으로 나타나 자연 호전되지만, 개인에 따라 수 주간 지속될 수 있습니다.<br><br>\
 드물게 화상, 수포, 감각 이상, 피부염 등의 이상 반응이 발생할 수 있으며, 이 경우 냉찜질, 진정치료, 필요 시 추가 약물치료 또는 타 의료기관 연계를 통해 적절한 처치를 시행합니다.</div>\
 <div class="c-block"><b class="tt">3. 환불 규정</b>\
 이미 받은 시술은 환불이 불가하며, 패키지 결제 후 차액 환불할 경우, 패키지 변경가격 기준으로 환불합니다.<br><br>\
-환불 예시 : 3회 패키지를 결제하여 1회 진행 후 나머지 2회를 환불 할 경우, 처음부터 1회 패키지를 진행했다 가정한 뒤 그 차액을 환불합니다. 단, 이벤트 패키지는 이벤트 가격을 기준으로 환불합니다.</div>\
+환불 예시 : 3회 패키지를 결제하여 1회 진행 후 나머지 2회를 환불 할 경우, 처음부터 1회 패키지를 진행했다 가정한 뒤 그 차액을 환불합니다. 단, 이벤트 패키지는 이벤트 가격을 기준으로 환불합니다.<br><br>\
+선결제한 시술(패키지·시술권)의 이용 기한은 결제일로부터 1년입니다.</div>\
 <div class="c-block"><b class="tt">4. 확인</b>\
 <div class="chk"><input type="checkbox" data-req="1"> <span>본인은 위 내용에 관하여 충분히 설명을 듣고, 정확하게 이해한 상태에서 이 시술동의서를 작성하였습니다.</span></div>\
 <div class="chk"><input type="checkbox" data-req="1"> <span>시술 후 반응에 대한 의학적 처치를 담당 의사에게 위임하며 동의합니다.</span></div>\
@@ -373,12 +383,13 @@ Ex. 3개월 패키지 접수 후 1개월분만 처방받고 양도하는 경우 
 <div class="agreeRow"><label><input type="radio" name="ag_asymRefund" value="Y" data-req="1"> 동의함</label>\
 <label><input type="radio" name="ag_asymRefund" value="N"> 동의하지 않음</label></div></div>' }
 ];
-/* 조합 프리셋 — 회의(260723) 요청 반영: 컷/웨이브 시술+마케팅 조합 포함 */
+/* [261021] 시술 프리셋 = 시술 동의서 한 장(procAll) — 아크로컷·ONDA·슈링크 */
+/* 조합 프리셋 — 회의(260723) 요청 반영: 컷/온다 시술+마케팅 조합 포함 (261001 원장 '웨이브 없어졌다' — 동의서 글자에서 웨이브 뺌, id procWave 는 서명 기록 때문에 그대로) */
 var PRESETS = [
   { name:"다이어트 신환", ids:["privacy","refund"] },
-  { name:"시술 신환", ids:["privacy","procCut","procWave","photo"] },
-  { name:"다초+시술", ids:["privacy","refund","procCut","procWave","photo"] },
-  { name:"시술+마케팅만", ids:["procCut","procWave","photo"] },
+  { name:"시술 신환", ids:["privacy","procAll","photo"] },
+  { name:"다초+시술", ids:["privacy","refund","procAll","photo"] },
+  { name:"시술+마케팅만", ids:["procAll","photo"] },
   { name:"안면비대칭", ids:["privacy","asymProc","asymRefund"] },
   { name:"미성년자 추가", ids:["minor"], add:true },
   { name:"전체 해제", ids:[] }
@@ -389,6 +400,7 @@ function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&
 function renderStaff(){
   var list = document.getElementById("formList"); list.innerHTML = "";
   FORMS.forEach(function(f){
+    if (f.retired) return;   /* [261021] 내린 폼(procCut·procWave)은 목록에서만 숨김 — 정의는 옛 서명본 판별·문구 판 기록 때문에 남김 */
     var d = document.createElement("label");
     d.className = "formpick"; d.id = "pick_" + f.id;
     d.innerHTML = '<input type="checkbox" value="' + f.id + '" onchange="togglePick(this)">' +
